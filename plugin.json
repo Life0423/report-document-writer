@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "good-writer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Evidence-first Chinese reports and formal documents, with careful revision and feedback-driven improvement.",
   "author": {
     "name": "Life0423",
